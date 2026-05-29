@@ -1,36 +1,50 @@
-# TestHaydee
+# TestHaydee – Control de Tareas
 
-Breve descripción del proyecto.
+Aplicación web sencilla en Python (Flask) para llevar el control de tareas desde el navegador.
 
-## Descripción
+## Funcionalidades
 
-Este repositorio contiene el proyecto **TestHaydee**. Aquí puedes describir el propósito, alcance y funcionalidades principales.
+- Agregar tareas
+- Marcar / desmarcar tareas como completadas
+- Eliminar tareas
+- API JSON para consultar tareas (`GET /tasks`)
 
 ## Requisitos previos
 
-- (Agrega aquí las dependencias necesarias, por ejemplo Node.js, Python, .NET, etc.)
+- Python 3.10 o superior
 
 ## Instalación
 
 ```bash
-# Clonar el repositorio
 git clone <url-del-repositorio>
 cd TestHaydee
-
-# Instalar dependencias
-# (comando según el stack del proyecto)
+pip install -r requirements.txt
 ```
 
 ## Uso
 
 ```bash
-# Comando para ejecutar el proyecto
+python app.py
+```
+
+Abre tu navegador en `http://127.0.0.1:5000` para usar la aplicación.
+
+## Pruebas
+
+```bash
+pip install pytest
+python -m pytest test_app.py -v
 ```
 
 ## Estructura del proyecto
 
 ```
 TestHaydee/
+├── app.py                # Aplicación Flask
+├── templates/
+│   └── index.html        # Interfaz web
+├── test_app.py           # Pruebas
+├── requirements.txt      # Dependencias
 └── README.md
 ```
 
