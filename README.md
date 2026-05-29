@@ -1,37 +1,62 @@
-# TestHaydee
+# TestHaydee - Gestor de Tareas
 
-Breve descripción del proyecto.
-
-## Descripción
-
-Este repositorio contiene el proyecto **TestHaydee**. Aquí puedes describir el propósito, alcance y funcionalidades principales.
+Aplicación sencilla en JavaScript para el manejo de tareas desde la línea de comandos.
 
 ## Requisitos previos
 
-- (Agrega aquí las dependencias necesarias, por ejemplo Node.js, Python, .NET, etc.)
+- [Node.js](https://nodejs.org/) v14 o superior
 
 ## Instalación
 
 ```bash
-# Clonar el repositorio
-git clone <url-del-repositorio>
+git clone https://github.com/hmacias2020/TestHaydee.git
 cd TestHaydee
-
-# Instalar dependencias
-# (comando según el stack del proyecto)
+npm install
 ```
 
 ## Uso
 
 ```bash
-# Comando para ejecutar el proyecto
+# Agregar una tarea
+node src/index.js add "Comprar leche"
+
+# Listar todas las tareas
+node src/index.js list
+
+# Listar solo tareas pendientes
+node src/index.js list pending
+
+# Listar solo tareas completadas
+node src/index.js list completed
+
+# Marcar una tarea como completada (por id)
+node src/index.js complete 1
+
+# Eliminar una tarea (por id)
+node src/index.js delete 1
+
+# Mostrar ayuda
+node src/index.js help
+```
+
+## Ejecutar pruebas
+
+```bash
+npm test
 ```
 
 ## Estructura del proyecto
 
 ```
 TestHaydee/
-└── README.md
+├── README.md
+├── package.json
+├── .gitignore
+├── src/
+│   ├── index.js          # Punto de entrada CLI
+│   └── taskManager.js    # Módulo de gestión de tareas
+└── tests/
+    └── taskManager.test.js  # Pruebas unitarias
 ```
 
 ## Contribuir
@@ -44,7 +69,7 @@ TestHaydee/
 
 ## Licencia
 
-Este proyecto se distribuye bajo la licencia que definas (por ejemplo, MIT).
+Este proyecto se distribuye bajo la licencia MIT.
 
 ## Autor
 
