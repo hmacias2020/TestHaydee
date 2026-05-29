@@ -29,8 +29,9 @@ def save_tasks(tasks, filepath=DEFAULT_FILE):
 def add_task(description, filepath=DEFAULT_FILE):
     """Agrega una nueva tarea."""
     tasks = load_tasks(filepath)
+    next_id = max((t["id"] for t in tasks), default=0) + 1
     task = {
-        "id": len(tasks) + 1,
+        "id": next_id,
         "description": description,
         "completed": False,
     }
@@ -105,7 +106,11 @@ def main():
         if len(sys.argv) < 3:
             print("Error: Debes proporcionar el ID de la tarea.")
             sys.exit(1)
-        task_id = int(sys.argv[2])
+        try:
+            task_id = int(sys.argv[2])
+        except ValueError:
+            print("Error: El ID debe ser un número entero.")
+            sys.exit(1)
         task = complete_task(task_id)
         if task:
             print(f"Tarea completada: {task['id']}. {task['description']}")
@@ -116,7 +121,11 @@ def main():
         if len(sys.argv) < 3:
             print("Error: Debes proporcionar el ID de la tarea.")
             sys.exit(1)
-        task_id = int(sys.argv[2])
+        try:
+            task_id = int(sys.argv[2])
+        except ValueError:
+            print("Error: El ID debe ser un número entero.")
+            sys.exit(1)
         if delete_task(task_id):
             print(f"Tarea {task_id} eliminada.")
         else:
