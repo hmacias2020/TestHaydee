@@ -1,14 +1,14 @@
 # TestHaydee
 
-Breve descripción del proyecto.
+Aplicación sencilla para el manejo de tareas en Python.
 
 ## Descripción
 
-Este repositorio contiene el proyecto **TestHaydee**. Aquí puedes describir el propósito, alcance y funcionalidades principales.
+Este repositorio contiene una aplicación de línea de comandos para gestionar tareas. Permite agregar, listar, completar y eliminar tareas. Las tareas se almacenan en un archivo JSON local (`tasks.json`).
 
 ## Requisitos previos
 
-- (Agrega aquí las dependencias necesarias, por ejemplo Node.js, Python, .NET, etc.)
+- Python 3.7 o superior
 
 ## Instalación
 
@@ -16,22 +16,39 @@ Este repositorio contiene el proyecto **TestHaydee**. Aquí puedes describir el 
 # Clonar el repositorio
 git clone <url-del-repositorio>
 cd TestHaydee
-
-# Instalar dependencias
-# (comando según el stack del proyecto)
 ```
+
+No se requieren dependencias externas.
 
 ## Uso
 
 ```bash
-# Comando para ejecutar el proyecto
+# Agregar una tarea
+python task_manager.py add "Comprar leche"
+
+# Listar todas las tareas
+python task_manager.py list
+
+# Marcar una tarea como completada (por ID)
+python task_manager.py complete 1
+
+# Eliminar una tarea (por ID)
+python task_manager.py delete 1
+```
+
+## Pruebas
+
+```bash
+python -m unittest test_task_manager -v
 ```
 
 ## Estructura del proyecto
 
 ```
 TestHaydee/
-└── README.md
+├── README.md
+├── task_manager.py
+└── test_task_manager.py
 ```
 
 ## Contribuir
