@@ -7,8 +7,12 @@ function loadTasks() {
   if (!fs.existsSync(DATA_FILE)) {
     return [];
   }
-  const data = fs.readFileSync(DATA_FILE, "utf-8");
-  return JSON.parse(data);
+  try {
+    const data = fs.readFileSync(DATA_FILE, "utf-8");
+    return JSON.parse(data);
+  } catch {
+    return [];
+  }
 }
 
 function saveTasks(tasks) {
