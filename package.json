@@ -1,0 +1,22 @@
+{
+  "name": "testhaydee",
+  "version": "1.0.0",
+  "description": "Aplicación sencilla para el manejo de tareas en JavaScript.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node tests/taskManager.test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hmacias2020/TestHaydee.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/hmacias2020/TestHaydee/issues"
+  },
+  "homepage": "https://github.com/hmacias2020/TestHaydee#readme"
+}
